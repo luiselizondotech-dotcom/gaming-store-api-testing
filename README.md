@@ -7,7 +7,7 @@
 
 ## Contexto del Negocio
 
-Steam es la plataforma de distribucion de videojuegos mas grande del mundo con mas de 120 millones de usuarios activos. La integridad de su API es critica para el negocio ya que miles de aplicaciones y servicios de terceros dependen de ella para mostrar precios, resenas y detalles de juegos.
+Steam es la plataforma de distribucion de videojuegos mas grande del mundo con mas de 120 millones de usuarios activos. La integridad de su API es critica para el negocio ya que miles de aplicaciones y servicios de terceros dependen de ella para mostrar precios, reseñas y detalles de juegos.
 
 Este proyecto automatiza pruebas sobre la API publica de Steam validando que los endpoints respondan correctamente con datos consistentes y estructuras de respuesta validas.
 
